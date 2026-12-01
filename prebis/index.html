@@ -17,6 +17,7 @@
     <a class="brand" href="../guide/"><img src="https://wow.zamimg.com/images/wow/icons/medium/ability_druid_catform.jpg" alt=""><span>Forever Druid</span></a>
     <nav class="tabs" role="tablist" aria-label="Page sections">
       <button role="tab" data-tab="gear" aria-selected="true">Gear by slot</button>
+      <button role="tab" data-tab="list" aria-selected="false">Checklist</button>
       <button role="tab" data-tab="all" aria-selected="false">Both sets</button>
       <button role="tab" data-tab="howto" aria-selected="false">How to gear</button>
       <button role="tab" data-tab="method" aria-selected="false">Method</button>
@@ -44,6 +45,7 @@
     <p class="sub" style="margin:-6px 0 16px">Δ DPS is the gap to the set's own item, with every other slot unchanged and the set's enchant on the new item. A gap under about 2 DPS is a tie.</p>
     <div class="cards" id="cards"></div>
   </section>
+  <section data-panel="list" hidden><div id="checklist"></div></section>
   <section data-panel="all" hidden>
     <p class="sub">Both sets side by side. Faded rows are the same in both.</p>
     <div class="card scroll"><table id="matrix"></table></div>
