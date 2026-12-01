@@ -56,7 +56,7 @@ def add(iid, suffix=None):
     if key not in items:
         name = it['name'] + (' ' + g.SUFFIX[suffix]['name'] if suffix else '')
         items[key] = {'id': iid, 'name': name, 'icon': it.get('icon'), 'q': it.get('quality'), 'stats': stat_line(it, suffix),
-                      'src': src(it), 'set': it.get('setName'), 'side': it.get('factionRestriction', 0)}
+                      'src': src(it), 'ilvl': g.ilvl(it), 'set': it.get('setName'), 'side': it.get('factionRestriction', 0)}
     return key
 
 

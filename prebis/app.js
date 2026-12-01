@@ -13,7 +13,7 @@
   if (tabs.includes(location.hash.slice(1))) state.tab = location.hash.slice(1);
 
   const item = k => D.items[k];
-  const name = (k, cls = '') => { const it = item(k); return `<a class="q${it.q} ${cls}" href="${WH}${it.id}" target="_blank" rel="noopener">${esc(it.name)}</a>`; };
+  const name = (k, cls = '') => { const it = item(k); return `<a class="q${it.q} ${cls}" href="${WH}${it.id}" target="_blank" rel="noopener">${esc(it.name)}</a> <span class="lab">ilvl ${it.ilvl}</span>`; };
   const ic = (k, sz = 'medium') => `<i class="ic" style="background-image:url(${icon(item(k).icon, sz)})"></i>`;
 
   function slotRow(label, w) {
