@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forever Druid · Pre-raid best in slot</title>
+<link rel="icon" href="https://wow.zamimg.com/images/wow/icons/medium/ability_druid_catform.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../guide/style.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="../guide/"><img src="https://wow.zamimg.com/images/wow/icons/medium/ability_druid_catform.jpg" alt=""><span>Forever Druid</span></a>
+    <nav class="tabs" role="tablist" aria-label="Page sections">
+      <button role="tab" data-tab="gear" aria-selected="true">Gear by slot</button>
+      <button role="tab" data-tab="all" aria-selected="false">Both sets</button>
+      <button role="tab" data-tab="howto" aria-selected="false">How to gear</button>
+      <button role="tab" data-tab="method" aria-selected="false">Method</button>
+    </nav>
+    <a class="bis" href="../guide/">Class guide ↗</a>
+  </div>
+  <div class="buildbar">
+    <div class="bb-in">
+      <span class="bb-label">Set</span>
+      <div class="seg" id="setseg" role="group" aria-label="Switch set"></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">WoW Forever · Phase 1 · Feral Cat</p>
+    <h1>Pre-raid best in slot</h1>
+    <p class="lede" id="lede"></p>
+  </section>
+
+  <section data-panel="gear">
+    <div class="doll card" id="doll"></div>
+    <h2 class="h-sm" style="margin-top:28px">Every option, slot by slot</h2>
+    <p class="sub" style="margin:-6px 0 16px">Δ DPS is the gap to the set's own item, with every other slot unchanged and the set's enchant on the new item. A gap under about 2 DPS is a tie.</p>
+    <div class="cards" id="cards"></div>
+  </section>
+  <section data-panel="all" hidden>
+    <p class="sub">Both sets side by side. Faded rows are the same in both.</p>
+    <div class="card scroll"><table id="matrix"></table></div>
+  </section>
+  <section data-panel="howto" hidden><div class="prose" id="howto"></div></section>
+  <section data-panel="method" hidden><div class="prose card" id="method"></div></section>
+  <footer class="foot" id="foot"></footer>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
