@@ -1,0 +1,20 @@
+{
+  "name": "Hockeystyrke",
+  "short_name": "Hockeystyrke",
+  "description": "Styrketræning til ishockey: to pas om ugen med animerede øvelser, muskelkort og træningslog.",
+  "lang": "da",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10223a",
+  "theme_color": "#4fb3e8",
+  "categories": ["health", "fitness", "sports"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hockeystyrke</title>
+<meta name="description" content="Styrketræning til ishockey: to pas om ugen med animerede øvelser, muskelkort og træningslog.">
+<meta name="theme-color" content="#4fb3e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#123a5c" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hockeystyrke">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="htop">
+      <h1><a href="#" data-home="1">Hockeystyrke</a></h1>
+      <a class="gear" href="#indstillinger" aria-label="Indstillinger">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5A3.5 3.5 0 1 0 12 8.5a3.5 3.5 0 0 0 0 7Zm7.4-2.5a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.4 2.5a7.4 7.4 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.4 7.4 0 0 0 1.7 1L11 21h4l.4-2.5a7.4 7.4 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6Z"/></svg>
+      </a>
+    </div>
+    <p class="intro">To styrkepas om ugen, der giver et kraftigere skøjteskub, hårdere skud og færre lyskeskader. Fold en dag ud, skriv dine kg og reps, og tryk på en øvelse for at se, hvordan den laves.</p>
+    <p id="status">Åbner din træningslog…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="list" aria-label="Træningsdage"></section>
+  <section id="detail" aria-live="polite"></section>
+  <section id="settings" aria-labelledby="set-h"></section>
+</main>
+
+<section class="notes">
+  <div class="wrap">
+    <h2>Sådan bruger du programmet</h2>
+    <div class="rules">
+      <div><b>2 pas om ugen</b><p>Dag A og Dag B med mindst én hviledag imellem. Læg ikke tung bentræning dagen før en kamp – dagen efter isen er bedre.</p></div>
+      <div><b>10 minutters opvarmning</b><p>Vælg en af opvarmningerne under hver dag. De passer til dagens øvelser, og ingen af dem indeholder løb.</p></div>
+      <div><b>Læg på, når det er let</b><p>Klarer du alle sæt med det øverste antal gentagelser og pæn teknik, så læg 2,5–5 kg på næste gang (1–2 kg på håndvægte).</p></div>
+      <div><b>Stop før det bliver grimt</b><p>Afslut hvert sæt med 1–2 gentagelser i reserve. Teknik før kilo, især på dødløft og squat.</p></div>
+      <div><b>Ømhed er ok, smerte er ikke</b><p>Mærker du skarp smerte i led, lyske eller lænd, så stop øvelsen og få en fysioterapeut eller træner til at kigge på det.</p></div>
+    </div>
+  </div>
+</section>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
